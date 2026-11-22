@@ -1,6 +1,6 @@
 # slavapa — Week 1 community contributions
 
-Playwright-enhanced scraper plus Day 1 / Day 2 website summarizer exercises.
+Playwright-enhanced scraper, Day 1 / Day 2 summarizers, and Week 1 AI tutor exercise.
 
 **Sites tested:** kabbalahmedia.info, michaellaitman.com, kabuconnect.com
 
@@ -27,6 +27,7 @@ Confirm [http://localhost:11434/](http://localhost:11434/) shows `Ollama is runn
 - `day1_email_subject.ipynb` — Day 1 exercise: suggest email subject lines from a draft body
 - `day1_playwright_exercise.ipynb` — Day 1 summarizer demo with Playwright + OpenAI
 - `day2_ollama_summarizer.ipynb` — Day 2 homework: same summarizer via local Ollama (`llama3.2`)
+- `week1_ai_tutor.ipynb` — Week 1 exercise: personal technical tutor (OpenAI streaming + Ollama, multi-shot prompts)
 - `requirements.txt` — Playwright dependency
 
 ## Usage in a notebook
