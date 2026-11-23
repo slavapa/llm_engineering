@@ -9,12 +9,14 @@ alwaysApply: true
 
 - **Origin (course author):** `https://github.com/ed-donner/llm_engineering`
 - **Local clone:** this workspace (no personal fork)
+- **`main`:** keep clean and in sync with `origin/main` (course notebooks only)
+- **`slavapa`:** all personal/local exercise work and Cursor rules
 
 ## Git workflow
 
 1. Keep `origin` pointing at the course repo (`ed-donner/llm_engineering`).
-2. Sync course updates: `git fetch origin && git merge origin/main` (resolve conflicts in course files only).
-3. Do not push to `origin` (you are not a collaborator); keep exercise work local.
+2. On `main`, sync course updates: `git fetch origin && git merge origin/main`.
+3. Do exercise work on `slavapa` (`git switch slavapa`); do not push to `origin`.
 4. Optional PR later: re-fork on GitHub, add it as a remote, put shareable solutions in `weekN/community-contributions/slavapa/` only.
 
 ## Where exercises go
