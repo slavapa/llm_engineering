@@ -7,17 +7,15 @@ alwaysApply: true
 
 ## Repository layout
 
-- **Upstream (course author):** `https://github.com/ed-donner/llm_engineering`
-- **Your fork (origin):** `https://github.com/slavapa/llm_engineering`
-- **Local clone:** this workspace
+- **Origin (course author):** `https://github.com/ed-donner/llm_engineering`
+- **Local clone:** this workspace (no personal fork)
 
 ## Git workflow
 
-1. Keep `origin` pointing at your fork (`slavapa/llm_engineering`).
-2. Add upstream once: `git remote add upstream https://github.com/ed-donner/llm_engineering.git`
-3. Sync course updates: `git fetch upstream && git merge upstream/main` (resolve conflicts in course files only).
-4. Push your work: `git push origin main`.
-5. Optional PR to upstream: put **shareable** solutions in `weekN/community-contributions/slavapa/` only.
+1. Keep `origin` pointing at the course repo (`ed-donner/llm_engineering`).
+2. Sync course updates: `git fetch origin && git merge origin/main` (resolve conflicts in course files only).
+3. Do not push to `origin` (you are not a collaborator); keep exercise work local.
+4. Optional PR later: re-fork on GitHub, add it as a remote, put shareable solutions in `weekN/community-contributions/slavapa/` only.
 
 ## Where exercises go
 
